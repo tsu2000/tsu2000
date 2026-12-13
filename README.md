@@ -3,11 +3,11 @@
 
 <br>
 <p align="left">
-<img src="https://readme-typing-svg.herokuapp.com?font=Cal+Sans&size=32&duration=3000&pause=500&color=30ec58&width=800&height=50&lines=Hi+%F0%9F%91%8B+I'm+Teng+Suan,+recent+NUS+BBA+Graduate!;I'm+passionate+about+data+science+and+analytics;Check+out+some+of+my+projects+below!%3A" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Cal+Sans&size=32&duration=3000&pause=500&color=30ec58&width=900&height=100&lines=Hi+%F0%9F%91%8B+I'm+Teng+Suan,+NUS+BBA+Graduate!;Exploring+Data+Analytics+%26+Data+Science+%F0%9F%93%8A;Turning+Data+into+Meaningful+Insights!;Check+out+my+projects+below!">
 </p> 
 
-- 🎓 Hi! I’m Teng Suan, a recent BBA graduate from the National University of Singapore
-- 🤝 I'm currently open to any data-related projects. Let’s collaborate and build something useful!
+- 🎓 BBA Graduate from NUS | Accountancy Professional
+- 🤝 Interested in exploring the intersection of finance, accounting, and data analytics. Always keen to learn, work on data-related projects, and collaborate with others to build meaningful solutions!
 - 📫 You can reach me at: **ngtengsuan@gmail.com**
 - 🌐 Visit my personal website [**here**](https://tsu2000.github.io/)
 
